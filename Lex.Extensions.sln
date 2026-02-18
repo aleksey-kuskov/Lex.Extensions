@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lex.Extensions", "Lex.Extensions\Lex.Extensions.csproj", "{E1B4212B-FFE3-44F8-BE44-5AEBD1B8C5A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lex.Extensions.Tests", "Lex.Extensions.Tests\Lex.Extensions.Tests.csproj", "{90237D8A-CBD9-4AB8-BA05-11FFEDBC1E15}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E1B4212B-FFE3-44F8-BE44-5AEBD1B8C5A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1B4212B-FFE3-44F8-BE44-5AEBD1B8C5A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1B4212B-FFE3-44F8-BE44-5AEBD1B8C5A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1B4212B-FFE3-44F8-BE44-5AEBD1B8C5A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90237D8A-CBD9-4AB8-BA05-11FFEDBC1E15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90237D8A-CBD9-4AB8-BA05-11FFEDBC1E15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90237D8A-CBD9-4AB8-BA05-11FFEDBC1E15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90237D8A-CBD9-4AB8-BA05-11FFEDBC1E15}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
